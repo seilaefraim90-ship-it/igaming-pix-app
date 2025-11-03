@@ -1,0 +1,9 @@
+    <?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">IGaming Notif</string>
+    <string-array name="status_array">
+        <item>Concluído</item>
+        <item>Pendente</item>
+        <item>Falhou</item>
+    </string-array>
+</resources>
